@@ -18,6 +18,10 @@ After: the colors and transparent option are visible.
 
 ![Color swatches after the fix in forced colors mode](https://raw.githubusercontent.com/DaviMattoso/excalidraw/notes-forced-colors-palette/docs/forced-colors-after.png)
 
+Full editor after the fix, with a selected rectangle and the corrected palette visible:
+
+![Full Excalidraw editor in light forced colors mode with visible color swatches](https://raw.githubusercontent.com/DaviMattoso/excalidraw/notes-forced-colors-palette/docs/forced-colors-light.png)
+
 Captured in Chromium using Playwright's forced colors emulation with a light system color scheme. The before capture disables this PR's forced-colors rule to reproduce the original behavior. This PR targets the palette only; other UI elements may need separate forced-colors improvements.
 
 ## Verification

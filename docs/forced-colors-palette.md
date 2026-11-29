@@ -12,6 +12,10 @@ After: the colors remain visible and transparency has a distinct diagonal mark.
 
 ![Color swatches after the fix in forced colors mode](./forced-colors-after.png)
 
-[See the full editor screenshot in light forced colors mode](./forced-colors-light.png). This change only targets the palette. Other UI elements may still need separate forced-colors improvements. Chromium emulation is not the same as a Windows Night sky installation.
+Full editor after the fix, with a selected rectangle and the corrected palette visible:
+
+![Full Excalidraw editor in light forced colors mode](./forced-colors-light.png)
+
+This change only targets the palette. Other UI elements may still need separate forced-colors improvements. Chromium emulation is not the same as a Windows Night sky installation.
 
 The code is on the [`fix/forced-colors-palette` branch](https://github.com/DaviMattoso/excalidraw/tree/fix/forced-colors-palette).
