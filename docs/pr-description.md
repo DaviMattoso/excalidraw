@@ -10,15 +10,15 @@ In forced colors mode, the browser replaces the color picker's swatch background
 
 ## Demo
 
-Dark forced colors:
+Before: forced colors replaces the swatch backgrounds, making the choices hard to distinguish.
 
-![Excalidraw color palette in dark forced colors mode](https://raw.githubusercontent.com/DaviMattoso/excalidraw/notes-forced-colors-palette/docs/forced-colors-dark.png)
+![Color swatches before the fix in forced colors mode](https://raw.githubusercontent.com/DaviMattoso/excalidraw/notes-forced-colors-palette/docs/forced-colors-before.png)
 
-Light forced colors:
+After: the colors and transparent option are visible.
 
-![Excalidraw color palette in light forced colors mode](https://raw.githubusercontent.com/DaviMattoso/excalidraw/notes-forced-colors-palette/docs/forced-colors-light.png)
+![Color swatches after the fix in forced colors mode](https://raw.githubusercontent.com/DaviMattoso/excalidraw/notes-forced-colors-palette/docs/forced-colors-after.png)
 
-Captured in Chromium using Playwright's forced colors emulation. These are browser emulations, not Windows Night sky screenshots.
+Captured in Chromium using Playwright's forced colors emulation with a light system color scheme. The before capture disables this PR's forced-colors rule to reproduce the original behavior. This PR targets the palette only; other UI elements may need separate forced-colors improvements.
 
 ## Verification
 
